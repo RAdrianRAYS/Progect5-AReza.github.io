@@ -31,7 +31,7 @@
                     align="center" 
                     color="#d7ffd4" 
                     position="0 0 -0.05 -0.05"
-                    scale="2 2 2"
+                    scale="3 2 2"
                     side="double">
             </a-text>
 
@@ -41,43 +41,7 @@
 
       </a-marker>
 
-
-            <!-- Your custom marker -->
-      <b-marker type="pattern" url="assets/pattern-Artboard 8patters.patt">
-        
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <b-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
-          
-          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
-          <b-entity rotation="-90 0 0">
-            
-            <!-- Main Text -->
-            <b-text value="What a family!" 
-                    align="center" 
-                    color="#afe7ff" 
-                    scale="2 2 2"
-                    side="double">
-            </b-text>
-
-            <!-- Shadow Text Layer for 3D depth -->
-            <b-text value="What a family!" 
-                    align="center" 
-                    color="#d7ffd4" 
-                    position="0 0 -0.05 -0.05"
-                    scale="2 2 2"
-                    side="double">
-            </b-text>
-
-          </b-entity>
-          
-        </b-entity>
-
-      </b-marker>
-
       <a-entity camera></a-entity>
-      <b-entity camera></b-entity>
     </a-scene>
   </body>
 </html>
